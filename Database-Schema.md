@@ -26,3 +26,17 @@
 | updated_at  | timestamp | not null                    |
 * `villain_id` references `villains table`
 ***
+### Ploys table
+***
+| column name | data type | details                               |
+|-------------|-----------|---------------------------------------|
+| id          | integer   | not null, primary key, auto-increment |
+| name        | string    | not null                              |
+| description | string    |                                       |
+| completed   | boolean   | default: false                        |
+| due_at      | datetime  | not null                              |
+| scheme_id   | integer   | not null, foreign key                 |
+| created_at  | datetime  | not null                              |
+| updated_at  | datetime  | not null                              |
+* `scheme_id` references `scheme table`
+***
