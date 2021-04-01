@@ -8,7 +8,7 @@ ToDoomList, a [Remember The Milk](https://www.rememberthemilk.com) clone, is a t
 
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria]()
+## [User Stories and Acceptance Criteria](https://github.com/CodingInRhythm/ToDoomList/wiki/User-Stories)
 
 List of user stories for each feature and their respective acceptance criteria
 
