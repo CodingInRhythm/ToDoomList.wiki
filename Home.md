@@ -10,4 +10,4 @@ Group scorecard: https://docs.google.com/spreadsheets/d/15w69DTpFuY_hEmlqpgx-Tpt
 
 MD Generator: https://www.tablesgenerator.com/markdown_tables
 
-
+Example Link: https://github.com/appacademy-starters/express-project-planning-example/wiki/User-Stories
