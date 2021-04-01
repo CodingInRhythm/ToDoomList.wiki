@@ -12,7 +12,7 @@ List of features needed for the minimum viable product, MVP
 
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema]()
+## [Database Schema](https://github.com/CodingInRhythm/ToDoomList/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
