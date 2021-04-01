@@ -40,14 +40,47 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-### Create FauxLists???
-* As a logged in user, I want to be able to create multiple schemes (list)
+### Schemes (Lists)
+* As a logged in user, I want to be able to interact with multiple schemes (list)
     * When I'm on the app page:
         * I can create a new scheme by clicking an add-scheme button
             * So that I can list my evil domination plans/ploys.
+            * And Scheme appears in List of schemes
+        * I can see a dropdown containing remove and rename options
+            * So that I can rename/remove schemes
+        * I can remove a scheme by clicking a delete button
+            * So that list no longer exists in DB or app page
+        * I can rename a scheme by selecting option from dropdown
+            * So that we can rename the scheme
+        * I can see number of tasks next to list name
 
-### Create Ploys
+
+
+### Ploys (Tasks)
 * As a logged in user, I want to be able to add ploys to my schemes
     * When I'm on the app page:
         * I can create a new ploy by clicking on the input box, filling out an input box and
         clicking the add ploy button
+            * So that ploy gets added to scheme
+        * I can see a dropdown containing remove and rename options
+            * So that I can rename/remove ploys
+        * I can remove a ploy by clicking a delete button from dropdown
+            * So that ploy no longer exists in DB or app page
+        * I can rename a ploy by selecting option from dropdown
+            * So that we can rename the ploy
+        * I can mark a ploy as complete
+            * So that I know a ploy is complete
+        * I can see ploys belonging to a scheme
+
+### Scheme Summary
+* As a logged in user, I want to be able to see a summary of my schemes
+    * When I'm on the app page:
+        * I can see the number of tasks to complete
+        * I can see the number of tasks completed
+        * (Maybe bonus) see time left to complete list
+
+### Inquire (Search)
+* As a logged in user, I want to be able to search for ploys
+    * When I'm on the app page:
+        * I can search on the input box in the header for ploys
+            * So that I can see all matching ploys
