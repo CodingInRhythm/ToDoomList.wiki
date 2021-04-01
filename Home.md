@@ -1,8 +1,41 @@
-Welcome to the ToDoomList wiki!
+# Welcome to the ToDoomList wiki!
+
+This example will be based off of [Remember The Milk](https://www.rememberthemilk.com).
+
+ToDoomList, a [Remember The Milk](https://www.rememberthemilk.com) clone, is a to do list application that allows Villains to create and maintain Schemes that can be tracked and completed.
+
+## [Feature List]()
+
+List of features needed for the minimum viable product, MVP
+
+## [User Stories and Acceptance Criteria]()
+
+List of user stories for each feature and their respective acceptance criteria
+
+## [Database Schema]()
+
+Schema of the PostgresQL database
+
+## [API Documentation]()
+
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+
+## [Frontend Routes]()
+
+Routes that return an HTML page that the user can interact with
 
 
 
-LINKS:
+
+
+
+
+
+
+
+
+
+Links:
 
 ToDoomList Features: https://docs.google.com/document/d/1DnNmKP1qz8tnV3RXM5_b32JP9lBbMtN638brNeKP3m0/edit?usp=sharing
 
