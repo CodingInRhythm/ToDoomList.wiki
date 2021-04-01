@@ -16,3 +16,13 @@
 | updated_at      | datetime  | not null                               |
 
 ***
+### **Schemes**
+| Column Name | Data Type | Details                     |
+|-------------|-----------|-----------------------------|
+| id          | int       | primary key, auto-increment |
+| name        | varchar   | not null, unique            |
+| villain_id  | int       | not null, foreign key       |
+| created_at  | timestamp | not null                    |
+| updated_at  | timestamp | not null                    |
+* `villain_id` references `villains table`
+***
