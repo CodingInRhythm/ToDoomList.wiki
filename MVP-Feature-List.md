@@ -1,6 +1,6 @@
 # MVP List
 
-
+ToDoomList, a Remember The Milk clone, is a to do list application that allows Villains to create and maintain Schemes that can be tracked and completed.
 
 ## 1. Home:
 * Log In
