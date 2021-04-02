@@ -23,10 +23,9 @@ This page displays a signup form.
 This page displays a home/landing page. This page will have a button to the log-in and sign-up pages
 * GET /
 
-## /
+## /ToDoomList
 
-### Sign up page
+### ToDoomList page
 
-This page displays a signup form.
-* GET /signup
-* POST /signup
+This page is where all the displays for CRUD operations on schemes/ploys will be placed.
+* GET /ToDoomList
