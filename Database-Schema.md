@@ -7,6 +7,7 @@
 | Column name     | Data type | Details                                |
 |-----------------|-----------|----------------------------------------|
 | id              | integer   | not null, primary key, auto-increment  |
+| title           | string    |                                        |
 | firstName      | string    | not null                               |
 | lastName       | string    |                               |
 | username        | string    | not null, unique                       |
