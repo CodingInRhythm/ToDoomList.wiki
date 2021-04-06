@@ -27,7 +27,7 @@
 | updatedAt  | timestamp | not null                    |
 * `villainId` references `villains table`
 ***
-### Ploys table
+### Ploys
 ***
 | column name | data type | details                               |
 |-------------|-----------|---------------------------------------|
