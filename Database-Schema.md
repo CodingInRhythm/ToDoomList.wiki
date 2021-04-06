@@ -7,13 +7,13 @@
 | Column name     | Data type | Details                                |
 |-----------------|-----------|----------------------------------------|
 | id              | integer   | not null, primary key, auto-increment  |
-| first_name      | string    | not null                               |
-| last_name       | string    | not null                               |
+| firstName      | string    | not null                               |
+| lastName       | string    | not null                               |
 | username        | string    | not null, unique                       |
 | email           | string    | not null, unique                       |
-| hashed_password | string    | not null                               |
-| created_at      | datetime  | not null                               |
-| updated_at      | datetime  | not null                               |
+| hashedPassword | string    | not null                               |
+| createdAt      | datetime  | not null                               |
+| updatedAt      | datetime  | not null                               |
 
 ***
 ### **Schemes**
@@ -21,10 +21,10 @@
 |-------------|-----------|-----------------------------|
 | id          | int       | primary key, auto-increment |
 | name        | varchar   | not null, unique            |
-| villain_id  | int       | not null, foreign key       |
-| created_at  | timestamp | not null                    |
-| updated_at  | timestamp | not null                    |
-* `villain_id` references `villains table`
+| villainId  | int       | not null, foreign key       |
+| createdAt  | timestamp | not null                    |
+| updatedAt  | timestamp | not null                    |
+* `villainId` references `villains table`
 ***
 ### Ploys table
 ***
@@ -34,9 +34,9 @@
 | name        | string    | not null                              |
 | description | string    |                                       |
 | completed   | boolean   | default: false                        |
-| due_at      | datetime  | not null                              |
-| scheme_id   | integer   | not null, foreign key                 |
-| created_at  | datetime  | not null                              |
-| updated_at  | datetime  | not null                              |
+| dueAt      | datetime  | not null                              |
+| schemeId   | integer   | not null, foreign key                 |
+| createdAt  | datetime  | not null                              |
+| updatedAt  | datetime  | not null                              |
 * `scheme_id` references `scheme table`
 ***
