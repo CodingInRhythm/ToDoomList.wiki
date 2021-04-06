@@ -8,7 +8,7 @@
 |-----------------|-----------|----------------------------------------|
 | id              | integer   | not null, primary key, auto-increment  |
 | firstName      | string    | not null                               |
-| lastName       | string    | not null                               |
+| lastName       | string    |                               |
 | username        | string    | not null, unique                       |
 | email           | string    | not null, unique                       |
 | hashedPassword | string    | not null                               |
