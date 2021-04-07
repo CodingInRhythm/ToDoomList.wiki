@@ -10,7 +10,7 @@
 | title           | string    |                                        |
 | firstName      | string    | not null                               |
 | lastName       | string    |                               |
-| username        | string    | not null, unique                       |
+| userName        | string    | not null, unique                       |
 | email           | string    | not null, unique                       |
 | hashedPassword | string    | not null                               |
 | createdAt      | datetime  | not null                               |
