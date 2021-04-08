@@ -36,7 +36,7 @@
 | description | string    |                                       |
 | completed   | boolean   | default: false                        |
 | dueAt      | datetime  | not null                              |
-| schemeId   | integer   | not null, foreign key                 |
+| schemeId   | integer   | foreign key                 |
 | createdAt  | datetime  | not null                              |
 | updatedAt  | datetime  | not null                              |
 * `scheme_id` references `scheme table`
